@@ -278,13 +278,7 @@
         <h2 class="section-title">Réservez votre moment de détente</h2>
         <p class="section-subtitle">Utilisez le calendrier ci-dessous pour choisir votre créneau</p>
       </div>
-      <div class="calendar-wrapper">
-        <iframe
-          class="calendar"
-          src="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1Wddn3i0WLbxD_yOb8lg0ABV9dj3ROGxNiV2gbdCZ5R7M2dMAOlfQeufzq8hS61OD_sPiroXCh"
-          frameborder="0">
-        </iframe>
-      </div>
+      <ReservationWidget />
     </section>
 
     <!-- Footer -->
@@ -327,6 +321,7 @@
 
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue'
+import ReservationWidget from './ReservationWidget.vue'
 
 const showBackToTop = ref(false)
 const heroSection = ref(null)
