@@ -276,15 +276,9 @@
       <div class="section-header">
         <span class="section-tag">Prendre Rendez-vous</span>
         <h2 class="section-title">Réservez votre moment de détente</h2>
-        <p class="section-subtitle">Utilisez le calendrier ci-dessous pour choisir votre créneau</p>
+        <p class="section-subtitle">Choisissez votre prestation et votre créneau en quelques clics</p>
       </div>
-      <div class="calendar-wrapper">
-        <iframe
-          class="calendar"
-          src="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1Wddn3i0WLbxD_yOb8lg0ABV9dj3ROGxNiV2gbdCZ5R7M2dMAOlfQeufzq8hS61OD_sPiroXCh"
-          frameborder="0">
-        </iframe>
-      </div>
+      <ReservationWidget />
     </section>
 
     <!-- Footer -->
@@ -327,6 +321,7 @@
 
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue'
+import ReservationWidget from './ReservationWidget.vue'
 
 const showBackToTop = ref(false)
 const heroSection = ref(null)
@@ -1161,28 +1156,6 @@ section {
 .reservation-section .section-title,
 .reservation-section .section-subtitle {
   color: #2c2c2c;
-}
-
-.calendar-wrapper {
-  max-width: 900px;
-  margin: 0 auto;
-  position: relative;
-  padding-bottom: 75%;
-  height: 0;
-  border-radius: 20px;
-  overflow: hidden;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
-  background: #fff;
-}
-
-.calendar {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: none;
-  background: #fff;
 }
 
 /* Footer */
